@@ -1,6 +1,6 @@
 # TheTimeVortex VPM Listing
 
-VPM repository listing for TheDoctor's Unity/VRC tools.
+VPM repository listing for TheTimeVortex's Unity/VRChat tools.
 
 ## Repository Listing URL
 

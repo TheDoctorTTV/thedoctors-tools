@@ -19,7 +19,7 @@
         {{~ listingInfo.Name ~}}
       </h1>
       {{~ if listingInfo.Description; ~}}
-      <div class="caption1 mb-2">{{ listingInfo.Description }}</div>
+      <div class="caption1 mb-2">{{ listingInfo.Description | string.replace "TheTimeVortex" "<a href='https://thetimevortex.net' target='_blank'>TheTimeVortex</a>" }}</div>
       {{~ end; ~}}
       <div class="col align-items-center">
         {{~ if listingInfo.Author.Email; ~}}
